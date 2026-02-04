@@ -214,10 +214,4 @@ pip install pandas numpy scipy pytest openpyxl
 - Stripping iteration: ~50ms per tenor (5 iterations per tenor)
 - File I/O (CSV + XLSX): ~1 second total
 
-## Author
 
-Created for quantitative finance coursework: Credit Complexity and Systemic Risk
-
-## License
-
-Educational use only.
